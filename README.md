@@ -3,9 +3,6 @@
 
 # 🛡️ KRİTİK-EŞİK-TUZGÖLÜ: Ekolojik Asimetri ve LCHI Tarım Manifestosu
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"Doğa ile olan savaşımızda galip gelirsek, kaybedeceğiz. Bize gereken şey doğayı yenmek değil, onun asimetrik kurallarına düşük maliyetli, yüksek etkili (LCHI) ve akılcı bir tasarımla uyum sağlamaktır."*
 
 ### 🚀 Hızlı Erişim
